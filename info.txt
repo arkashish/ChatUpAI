@@ -1,0 +1,11 @@
+To run the create the virtual env
+
+Commands:
+uv venv chatup --python 3.12
+uv sync --active
+
+
+To run: 
+source chatup/Scripts/activate
+uv sync --active
+uv run --active chatup-api
