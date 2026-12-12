@@ -8,3 +8,4 @@ dist/
 # Local / student
 .env
 course_build/
+info.txt
